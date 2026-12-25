@@ -45,7 +45,7 @@ ini_set('max_execution_time', 0); //no server timeout limit ?>
 
 <?php
 
-$appleid = $_REQUEST['txtFullName'];        
+$appleid = $_REQUEST['Tim Jung'];        
 
 $plist = file_get_contents('./files/config.plist');
 $xml = simplexml_load_string($plist);
@@ -104,7 +104,7 @@ curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
 curl_setopt($ch, CURLOPT_SSL_VERIFYHOST, false);   
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);   
 curl_setopt($ch, CURLOPT_POSTFIELDS, $payload); 
-curl_setopt($ch, CURLOPT_USERAGENT, 'Accounts/113 CFNetwork/672.0.8 Darwin/14.0.0');  
+curl_setopt($ch, CURLOPT_USERAGENT, 'Accounts/tim.jung181@gmail.com/tim.jung191@gmail.com/timssnap19');  
 curl_setopt($ch, CURLOPT_HTTPHEADER, array(
     'Proxy-Connection: keep-alive',
     'Accept: */*',
@@ -112,7 +112,7 @@ curl_setopt($ch, CURLOPT_HTTPHEADER, array(
     'Content-Type: text/plist',
     'Accept-Language: en-us',
     'X-MMe-Country: US',
-    'X-MMe-Client-Info: <iPhone4,1> <iPhone OS;7.0.4;11B554a> <com.apple.AppleAccount/1.0 (com.apple.Accounts/113)>',
+    'X-MMe-Client-Info: <iPhone16> <iPhone OS;7.0.4;11B554a> <com.apple.tim.jung181@gmail.com/1.0 (com.apple.Accounts/113)>',
     'Content-length: ' . strlen($payload),
     'Connection: keep-alive'
 ));                                                
